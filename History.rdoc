@@ -1,3 +1,9 @@
+=== 1.8.1 / 2026-12-08
+
+* 1 bug fix:
+
+  * Fixed RegexpError for class/method names with regex metacharacters (splattael)
+
 === 1.8.0 / 2025-12-11
 
 * 1 minor enhancement:
